@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.55.0 (2026-12-14)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Other Changes
+* Generate the UI API client from code and check it for drift in CI by @a6kme in https://github.com/dograh-hq/dograh/pull/1127
+* fix(builder): keep unsaved settings edits when the assistant saves a change by @a6kme in https://github.com/dograh-hq/dograh/pull/1115
+* Add workspaces, member roles and per-route permissions to the API by @a6kme in https://github.com/dograh-hq/dograh/pull/1128
+* Add the workspace switcher, members page and role-aware UI by @a6kme in https://github.com/dograh-hq/dograh/pull/1129
+* Show the connected Dograh account's balance on self-hosted billing by @a6kme in https://github.com/dograh-hq/dograh/pull/1130
+* Build Community and Enterprise images from pinned sources and add the upgrade path by @a6kme in https://github.com/dograh-hq/dograh/pull/1131
+* fix(builder): tell users when the workflow builder is out of credits by @a6kme in https://github.com/dograh-hq/dograh/pull/1133
+* feat(auth): restore account settings and password changes for local and Stack Auth by @a6kme in https://github.com/dograh-hq/dograh/pull/1134
+* Fix Enterprise upgrade issues found in an end-to-end run by @a6kme in https://github.com/dograh-hq/dograh/pull/1135
+* chore(ee): pin dograh-ee 685c23f by @a6kme in https://github.com/dograh-hq/dograh/pull/1136
+
+
+**Full Changelog**: https://github.com/dograh-hq/dograh/compare/dograh-v1.54.0...dograh-v1.55.0
+
 ## 1.54.0 (2026-12-12)
 
 <!-- Release notes generated using configuration in .github/release.yml at main -->
